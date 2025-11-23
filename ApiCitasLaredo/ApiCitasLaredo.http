@@ -1,0 +1,6 @@
+@ApiCitasLaredo_HostAddress = http://localhost:5111
+
+GET {{ApiCitasLaredo_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

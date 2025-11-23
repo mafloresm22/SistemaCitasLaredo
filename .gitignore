@@ -1,0 +1,48 @@
+# Visual Studio files
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Ww][Ii][Nn]32/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# .NET Core
+project.lock.json
+project.fragment.lock.json
+artifacts/
+*.csproj.nuget.dgspec.json
+*.csproj.nuget.g.props
+*.csproj.nuget.g.targets
+
+# Archivos compilados de TU código (mantener)
+*.exe
+*.pdb
+*.cache
+
+# Carpetas bin y obj (mantener)
+bin/
+obj/
+*/bin/
+*/obj/
+*/bin/Debug/
+*/bin/Release/
+*/obj/Debug/  
+*/obj/Release/
+
+# Archivos de proyecto
+*.csproj.user
+*.csproj.nuget.*
